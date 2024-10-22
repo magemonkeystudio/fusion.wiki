@@ -1,8 +1,8 @@
 ## Overview
-* Getting Started
+* [Getting Started](getting-started)
 ## Administrative
-* Commands
-* Permissions
-* In-Game Editor
-* Config Files
-* Supported Plugins
+* [Commands](commands)
+* [Permissions](permissions)
+* [In-Game Editor](in-game-editor)
+* [Config Files](config-files)
+* [Supported Plugins](supported-plugins)
