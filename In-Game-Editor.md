@@ -1,19 +1,20 @@
 # Handling Professions
 ## General Configuration
 
-## Browsing
+## Browse
+The browse menu is where you join the professions you want to level up.
 ### Usage
 You open the browse gui with the command `/craft browse`.
 
 ![](../../images/features/browse_gui.png)<br>
 
-In case you dont want to open the browse gui all the time, you can also skip it by using `/craft join <profession>`
+In case you don't want to open the browse gui all the time, you can also skip it by using `/craft join <profession>`
 
 Leaving a profession is also possible with `/craft forget <profession>`. You will then have to confirm your action by typing `/craft confirm` again.
 
 ### BrowseGui configuration
 The browse gui is used to browse all configurated professions that are available to the player. 
-With that being said: Yes, you can also put some professions on 'draft' and edit them until you are satisfied a the creator.
+With that being said: Yes, you can also put some professions on 'draft' and edit them until you are satisfied in the creator.
 Once the professions are finish, integrate them into the browse gui and let the player choose from them.
 
 You can either use the [Ingame-Editor](../EditorUsage.md) or the config file below which explaines the structure of the browse config:
@@ -76,7 +77,7 @@ You can either use the [Ingame-Editor](../EditorUsage.md) or the config file bel
 ## Professions & Recipes
 ### Crafting recipes
 Lets come to the best part about Fusion: **The crafting mechanisms**
-As shown unter the [General Configuration](#General-Configuration) you can have two different types of crafting mechanism. One is the **Queue**, while the other is the **Manual**.
+As shown under the [General Configuration](#General-Configuration) you can have two different types of crafting mechanism. One is the **Queue**, while the other is the **Manual**.
 Both mechanism start inside of a gui, where you can see the recipes or specific categories of the recipes depending on how you configured your professions.
 
 First, we open the gui by typing `/craft use <profession>`.
@@ -98,7 +99,7 @@ The second one is the `conditions`-section, which are conditions that need be fu
 This is the part of crafting that is always the same. Now lets look further into the different mechanisms.
 
 #### Queue-Mechanism
-Queue is a mechanism that allows you to queue multiple recipes in a row so that once the first is finished, the seconds 'starts' to craft in the **background**.
+Queue is a mechanism that allows you to queue multiple recipes in a row so that once the first is finished, the seconds 'starts' to craft in the **background**. This allows you to leave and come back later to pick up your crafted items.
 Those queue-slots are defined as a '-' in the pattern of your gui, which can look like the following:
 ![](../../images/features/queue_slot.png)<br>
 
