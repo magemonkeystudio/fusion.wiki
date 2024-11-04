@@ -82,7 +82,7 @@ Both mechanism start inside of a gui, where you can see the recipes or specific 
 
 First, we open the gui by typing `/craft use <profession>`.
 
-In this simple case we have a wooden sword and cross bow available:
+In this simple case we have a wooden sword and cross bow available:<br>
 ![](https://github.com/magemonkeystudio/fusion/blob/dev/images/features/recipe_gui.png)<br>
 
 The green dye in this example represents a navigation button to get into the previous page. This can either be a category gui for this profession, or another 'page' of those recipes here (This gui is configured to always show a max. of 5 recipes at the same time).
