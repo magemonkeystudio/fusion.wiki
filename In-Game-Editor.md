@@ -6,7 +6,7 @@ The browse menu is where you join the professions you want to level up.
 ### Usage
 You open the browse gui with the command `/craft browse`.
 
-![](../../images/features/browse_gui.png)<br>
+![](https://github.com/magemonkeystudio/fusion/blob/dev/images/features/browse_gui.png)<br>
 
 In case you don't want to open the browse gui all the time, you can also skip it by using `/craft join <profession>`
 
