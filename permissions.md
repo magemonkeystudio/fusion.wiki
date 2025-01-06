@@ -6,7 +6,7 @@
 | fusion.craftedby                                    | When permitted, crafted items from the player will be signed so that others can see it's initials                 |
 | fusion.recipes                                      | Allows to use all recipes.                                                                                        |
 | fusion.recipe.*                                     | Allows to use all recipes.                                                                                        |
-| fusion.recipe.[reciüe]                              | Allows to use only one single recipe of the internal recipe name.                                                 |
+| fusion.recipe.[recipe]                              | Allows to use only one single recipe of the internal recipe name.                                                 |
 | fusion.reload                                       | Permits to use `/craft reload` which reloads the whole plugin.                                                    |
 | fusion.limit.[amount]                               | The maximum amount of professions a player can join at the same time.                                             |
 | fusion.use.*                                        | Allows to join all professions.                                                                                   |
