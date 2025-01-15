@@ -5,7 +5,7 @@
 | fusion.auto                                         | Permits to use `/craft auto` (automatic crafting in manual crafting mechanic)                                     |
 | fusion.browse                                       | When set to `false`, the player wont be able to use `/craft browse` anymore. If not set, its default is `true`.   |
 | fusion.craftedby                                    | When permitted, crafted items from the player will be signed so that others can see it's initials                 |
-| fusion.experience.<profession>.boost.<amount>       | Provides a specific amount of profession-exp boost (example: 20 -> 20%). Does not work with 0.5 -> 0.5%. |
+| fusion.experience.[profession].boost.<amount>       | Provides a specific amount of profession-exp boost (example: 20 -> 20%). Does not work with 0.5 -> 0.5%. |
 | fusion.recipes                                      | Allows to use all recipes.                                                                                        |
 | fusion.recipe.*                                     | Allows to use all recipes.                                                                                        |
 | fusion.recipe.[recipe]                              | Allows to use only one single recipe of the internal recipe name.                                                 |
