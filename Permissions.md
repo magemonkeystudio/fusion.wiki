@@ -18,3 +18,5 @@
 | fusion.queue.limit.[amount]                         | The global limit of how many recipes can be queued with the queue mechanic at the same time.                      |
 | fusion.queue.[profession].limit.[amount]            | The profession's limit of how many recipes can be queued with the queue mechanic at the same time.                |
 | fusion.queue.[profession].[category].limit.[amount] | The limit of the professions category of how many recipes can be queued with the queue mechanic at the same time. |
+| fusion.cooldown.<amount>                                        | Cooldown represents how long it takes to craft items. `fusion.cooldown.50` would allow players to craft items 50% faster. The `<amount>` effects how fast items will craft. |
+| fusion.experience.<profession>.boost.<amount>                                        | This permission will give your players an experience boost. Permissions stack. Example: `fusion.experience.<profession>.boost.20` & `fusion.experience.<profession>.boost.30`, you will get a total of 50% accumulated bonus |
